@@ -70,3 +70,5 @@ list active codes (high role only)
 show all commands
 
 most commands require verification first. the bot includes rate limiting and security features.
+
+[Cros Invite Link](https://discord.com/oauth2/authorize?client_id=1404043384456216596&permissions=8&integration_type=0&scope=bot)
